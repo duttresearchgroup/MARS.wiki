@@ -18,6 +18,6 @@ The following are defined
 We need to implement the pal_sys_info() function which returns a pointer to a sys_info_t object.
 sys_info_t describes the architecture. sys_info_t has the following:
 * Pointer to a list of core info
-* Frequency domain
-* Power domain
+* Frequency domain (DVFS domains)
+* Power domain (which core is sensed by which power sensor)
 
