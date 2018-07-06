@@ -6,7 +6,11 @@ Helper functions specific to platform
 ex: core mapping (how the kernel maps the core to an index)
 
 ## defs.h
-Defines number of CPUS, number of perf counters you can sample concurrently
+The following are defined
+* Number of CPU cores
+* Maximum number of perf counters than can be sampled concurrently
+* Maximum number of sensing windows
+* Minimum length of sensing window
 
 ## linux_sensing_setup
 
