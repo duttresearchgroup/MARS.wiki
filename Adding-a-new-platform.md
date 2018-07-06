@@ -15,3 +15,9 @@ The following are defined
 ## linux_sensing_setup
 
 ## linux_setup_info
+We need to implement the pal_sys_info() function which returns a pointer to a sys_info_t object.
+sys_info_t describes the architecture. sys_info_t has the following:
+* Pointer to a list of core info
+* Frequency domain
+* Power domain
+
