@@ -1,1 +1,1 @@
-Welcome to the sparta wiki!
+Welcome to the MARS wiki!
